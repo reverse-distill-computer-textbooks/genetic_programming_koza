@@ -1,0 +1,166 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "01 · Searching for executable explanations"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "02 · One induction problem, many outputs"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "03 · The fixed-string precursor"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "04 · Choosing a language for candidate programs"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "05 · The genetic programming loop"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "06 · Specifying the population search"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "07 · Four ways to score a program"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "08 · Measuring the search budget"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "09 · Distinguishing search from chance"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10 · Learning expressions from residuals"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11 · Control policies scored by accumulated cost"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12 · Global behavior from local decisions"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13 · Layered reactive policies"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14 · Entropy as an objective for pattern dynamics"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15 · Strategies rather than single moves"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16 · Learning against an evolving opponent"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17 · Inducing compact classifiers"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18 · Loops, recursion and mutable interpreter state"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19 · Controlling which trees can be generated"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20 · Inventing reusable functions"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21 · Building layers of reusable functions"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22 · Parallel runs and populations"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23 · Search under imperfect evidence"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24 · The cost and benefit of extra primitives"
+  },
+  {
+    "file": "docs/25.md",
+    "title": "25 · Design choices inside the evolutionary loop"
+  },
+  {
+    "file": "docs/26.md",
+    "title": "26 · Checklist for specifying a GP experiment"
+  },
+  {
+    "file": "docs/27.md",
+    "title": "27 · Choosing among induction methods"
+  },
+  {
+    "file": "docs/28.md",
+    "title": "28 · Historical experiments and symbolic fixed points"
+  },
+  {
+    "file": "docs/29.md",
+    "title": "29 · Lessons and a reproducible next experiment"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A · Running and inspecting experiments"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B · Problem adapters for a common search engine"
+  },
+  {
+    "file": "docs/app-c.md",
+    "title": "Appendix C · The reusable search kernel"
+  },
+  {
+    "file": "docs/app-d.md",
+    "title": "Appendix D · Experiments that can be reproduced"
+  },
+  {
+    "file": "docs/app-e.md",
+    "title": "Appendix E · A focused tree interpreter"
+  },
+  {
+    "file": "docs/app-f.md",
+    "title": "Appendix F · Simplifying expression trees"
+  },
+  {
+    "file": "docs/app-g.md",
+    "title": "Appendix G · Checking the implementation"
+  },
+  {
+    "file": "docs/app-h.md",
+    "title": "Appendix H · Spend less evaluation time"
+  },
+  {
+    "file": "docs/app-i.md",
+    "title": "Appendix I · Reading mathematical notation"
+  },
+  {
+    "file": "docs/app-j.md",
+    "title": "Appendix J · Reading function signatures"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and sources"
+  }
+]
